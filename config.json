@@ -210,6 +210,7 @@
       "repo": "SysAdminDoc/HushFacebook",
       "branch": "main",
       "apkmirror_path": "facebook-2/facebook",
+      "min_sdk": 30,
       "display_name": "Facebook"
     },
     "com.facebook.orca": {
